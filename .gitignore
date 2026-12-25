@@ -1,0 +1,8 @@
+data/
+runs/
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+.env
