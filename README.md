@@ -230,4 +230,11 @@ The submission contains 33,061 predictions in the required format:
 id,delivery_minutes
 ```
 
+## Acknowledgements
+
+- OpenAI ChatGPT — for assistance with code implementation, experimentation, debugging, validation and documentation.
+- AI Confluence 2026, IIT Guwahati — for organising the competition and providing the dataset and problem statement.
+
+All model development and evaluation were conducted using the supplied competition dataset, without external datasets or mapping services.
+
 **Team Nirvi · AIC20260017**
